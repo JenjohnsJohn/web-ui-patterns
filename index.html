@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabs with roving keyboard focus</title>
+<style>
+*{box-sizing:border-box}
+body{margin:6vh auto;padding:0 6%;max-width:1080px;font:18px/1.6 system-ui;color:#172e35;background:#f8f6f1}
+button,input,select{padding:.75em 1em;font:inherit;border:1px solid #678;border-radius:.5em}
+button{color:white;background:#174e43;cursor:pointer}
+:focus-visible{outline:3px solid #ac440a;outline-offset:4px}
+button[aria-selected=false]{background:white;color:#174e43}section{padding:1rem}</style></head>
+<body><main><h1>Booking workspace</h1><div role="tablist" aria-label="View">
+<button role="tab" id="today" aria-controls="day">Today</button>
+<button role="tab" id="week" aria-controls="all">Week</button></div>
+<section role="tabpanel" tabindex="0" id="day" aria-labelledby="today">Two bookings today</section>
+<section role="tabpanel" tabindex="0" id="all" aria-labelledby="week">Nine bookings this week</section></main>
+<script src="demo.js"></script></body></html>
